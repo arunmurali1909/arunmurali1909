@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Arun 👋
 
-<!--
-**arunmurali1909/arunmurali1909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor of Computing graduate from the Australian National University.
 
-Here are some ideas to get you started:
+## Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineering
+- Cyber Security
+- Full Stack Development
+- Cloud Computing
+
+## Technologies
+
+Python • Java • React • TypeScript • SQL • FastAPI • Git
+
+## Featured Project
+
+### BETBOT
+
+Production-ready NBA Sports Analytics Platform
+
+The production repository is private because it is maintained as a collaborative team project.
+
+Technologies:
+
+- Python
+- React
+- FastAPI
+- PostgreSQL
+- Supabase
+- Render
+- Vercel
+
+Live Demo
+
+https://www.betbot.au
+
+Currently working on building a public engineering portfolio.
