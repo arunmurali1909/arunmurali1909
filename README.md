@@ -1,4 +1,4 @@
-# Hi, I'm Arun 👋
+# Hi, I'm Arunachalam Murali 👋
 
 Bachelor of Computing graduate from the Australian National University.
 
