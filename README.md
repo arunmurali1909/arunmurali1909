@@ -71,6 +71,15 @@ An Android app for exploring 2,600+ threatened Australian species, with a custom
 
 ➡️ **[Read the case study →](https://github.com/arunmurali1909/Threatened-AUS)**
 
+#### 🛡️ [Network Penetration Test](https://github.com/arunmurali1909/network-penetration-test) · Offensive security (COMP3704, 2024)
+A full capture-the-flag penetration test against 12 deliberately vulnerable services.
+
+- **Areas:** web (SQL injection, auth bypass) · binary services (path traversal, out-of-bounds read) · cryptography (RSA with reused primes, AES key brute force) · social engineering
+- **My role:** solo; reconnaissance, exploitation and a responsible write-up with a mitigation for every finding
+- **Tools:** Python (raw sockets, PyCryptodome), browser dev tools, Linux terminal
+
+➡️ **[Read the case study →](https://github.com/arunmurali1909/network-penetration-test)**
+
 *More coursework projects are being migrated from the university's GitLab.*
 
 ---
