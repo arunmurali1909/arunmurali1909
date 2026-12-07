@@ -1,6 +1,6 @@
 # Hi, I'm Arunachalam Murali 👋
 
-I'm a software engineer and a **Bachelor of Computing** graduate from the **Australian National University**, where I majored in **cyber security** and minored in **mathematics**. My degree spanned software design, data management and computer systems security, and that mix is still how I like to work: building something end to end, then caring about whether it's actually secure and properly deployed.
+I'm an aspiring software engineer and a **Bachelor of Computing** graduate from the **Australian National University**, where I majored in **cyber security** and minored in **mathematics**. My degree spanned software design, data management and computer systems security, and that mix is still how I like to work: building something end to end, then caring about whether it's actually secure and properly deployed.
 
 Most of my recent work is full-stack web. I built and run [BETBOT](https://www.betbot.au) with a friend, where I looked after the API, the frontend-backend integration, deployment and the database. I've also done Android development, and my security coursework (web exploitation, cryptography, systems security) left me genuinely interested in how systems break.
 
