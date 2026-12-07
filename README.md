@@ -15,7 +15,7 @@
 
 - 🎓 **Bachelor of Computing** graduate from the **Australian National University (ANU)**
 - 🛠️ I build and ship **full-stack web applications**, from FastAPI backends to React/TypeScript frontends, deployed to the cloud
-- 🌐 Co-built **[BETBOT](https://www.betbot.au)**, a live sports analytics platform with real users, auth and an automated data pipeline
+- 🌐 Co-built **[BETBOT](https://www.betbot.au)**, a live sports analytics platform. I owned the API layer, the frontend–backend integration, cloud deployment and the database
 - 🔐 Interested in **software engineering, cyber security, full-stack development and cloud computing**
 - 💼 Open to **graduate and junior software engineering roles**
 
@@ -53,7 +53,7 @@
 A production NBA analytics platform that builds statistically optimised Same Game Multis at a user's target odds.
 
 - **Stack:** React + TypeScript · FastAPI · Supabase/PostgreSQL · Docker · Render · Vercel · GitHub Actions
-- **My role:** containerised and deployed the backend and frontend, built the auth and slip-sharing flows, led front-end UX, and integrated product analytics
+- **My role:** built the FastAPI REST layer that connects the React frontend to the Python engine, deployed it with Docker on Render and Vercel, and managed the Supabase PostgreSQL database
 - **Highlights:** a probability model blending hit rates, distributions and implied odds; a nightly automated stats pipeline; and a race-safe credit system
 
 ➡️ **[Read the full case study →](https://github.com/arunmurali1909/BETBOT-showcase)**
