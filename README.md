@@ -1,10 +1,10 @@
 # Hi, I'm Arunachalam Murali 👋
 
-Software engineer and recent **Bachelor of Computing** graduate from the **Australian National University**. I like building things end to end - from a FastAPI backend to a React frontend, and getting it deployed and running in front of real users.
+I'm a software engineer and a **Bachelor of Computing** graduate from the **Australian National University**, where I majored in **cyber security** and minored in **mathematics**. My degree spanned software design, data management and computer systems security, and that mix is still how I like to work: building something end to end, then caring about whether it's actually secure and properly deployed.
 
-Most of my recent work has been on [BETBOT](https://www.betbot.au), a live sports analytics platform I built with a friend, where I looked after the API, the frontend-backend integration, deployment and the database. Outside of web work I've done Android development, and I have a soft spot for security after some of my coursework.
+Most of my recent work is full-stack web. I built and run [BETBOT](https://www.betbot.au) with a friend, where I looked after the API, the frontend-backend integration, deployment and the database. I've also done Android development, and my security coursework (web exploitation, cryptography, systems security) left me genuinely interested in how systems break.
 
-I'm currently open to **graduate and junior software engineering roles**.
+I'm currently open to **software engineering and cyber security roles**.
 
 **Tech I work with:** Python, Java, TypeScript/JavaScript, SQL · React, FastAPI, Tailwind · Supabase, PostgreSQL, Firebase · Docker, Vercel, Render, GitHub Actions
 
