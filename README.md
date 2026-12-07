@@ -43,6 +43,8 @@
 <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black" />
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
 
 ---
@@ -60,7 +62,16 @@ A production NBA analytics platform that builds statistically optimised Same Gam
 
 ### 🎓 University projects (ANU)
 
-Coursework and team projects from my degree are being migrated here from the university's GitLab. More coming soon.
+#### 🦘 [Threatened AUS](https://github.com/arunmurali1909/Threatened-AUS) · Android app (COMP2100, 2024)
+An Android app for exploring 2,600+ threatened Australian species, with a custom search query language.
+
+- **Stack:** Java · Android SDK · Firebase (Auth, Firestore, Storage) · Gradle · JUnit
+- **My role:** **team leader** of five; designed the query **grammar** and built the **tokenizer, recursive-descent parser** and **Factory/Iterator design patterns** behind the search
+- **Highlights:** structured queries such as `species = fauna; location = nsw`, clear error handling with custom exceptions, AVL-tree-backed search
+
+➡️ **[Read the case study →](https://github.com/arunmurali1909/Threatened-AUS)**
+
+*More coursework projects are being migrated from the university's GitLab.*
 
 ---
 
