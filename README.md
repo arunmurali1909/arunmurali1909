@@ -13,7 +13,7 @@ I'm currently open to **software engineering and cyber security roles**.
 ## Projects
 
 ### [BETBOT](https://github.com/arunmurali1909/BETBOT-showcase) - live at [betbot.au](https://www.betbot.au)
-A production NBA analytics platform that builds statistically optimised Same Game Multis at a user's target odds. Built with a teammate; it has real users, authentication and a nightly data pipeline.
+A production NBA analytics platform that builds statistically optimised Same Game Multis at a user's target odds. Built with two teammates; it has real users, authentication and a nightly data pipeline.
 
 I built the FastAPI REST layer connecting the React frontend to the Python engine, deployed the backend and frontend to Render and Vercel with Docker, and managed the Supabase/PostgreSQL database.
 
